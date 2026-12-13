@@ -362,6 +362,16 @@ nav a {
 .part-one p {
     font-size: clamp(0.75rem, 2vw, 0.9rem);
 }
+
+/* client report link */
+#client-report {
+    color: #a1a97a;
+    text-decoration: none;
+    font-weight: bold;
+}
+#client-report:hover {
+    text-decoration: underline;
+}
 /* flipping icons */
 /* Reference: https://dev.to/wildharmony/how-to-create-a-flip-animation-in-css-step-by-step-tutorial-1boo */
 .part-two {
@@ -1112,6 +1122,66 @@ table:hover {
     max-width: 300px;
     height: auto;
     border-radius: 15px;
+}
+
+/* Client Report */
+#intro-to-client-report {
+    background-color: #f4cdf58f;
+    padding: 5px;
+    margin: 35px 20px;
+    border-radius: 8px;
+    width: 100%;
+    box-shadow:  
+            0 4px 8px rgba(120, 100, 130, 0.15),
+            0 0 8px rgba(247, 174, 248, 0.2);
+}
+#client-report-section {
+    background-color: #f4cdf58f;
+    padding: 5px;
+    margin: 35px 20px;
+    border-radius: 8px;
+    width: 100%;
+    box-shadow:  
+            0 4px 8px rgba(120, 100, 130, 0.15),
+            0 0 8px rgba(247, 174, 248, 0.2);
+}
+#lead-developer-report {
+    background-color: #f4cdf58f;
+    padding: 5px;
+    margin: 35px 20px;
+    border-radius: 8px;
+    width: 100%;
+    box-shadow:  
+            0 4px 8px rgba(120, 100, 130, 0.15),
+            0 0 8px rgba(247, 174, 248, 0.2);
+}
+#junior-developer-report {
+    background-color: #f4cdf58f;
+    padding: 5px;
+    margin: 35px 20px;
+    border-radius: 8px;
+    width: 100%;
+    box-shadow:  
+            0 4px 8px rgba(120, 100, 130, 0.15),
+            0 0 8px rgba(247, 174, 248, 0.2);
+}
+#general-experience-reflections {
+    background-color: #f4cdf58f;
+    padding: 5px;
+    margin: 35px 20px;
+    border-radius: 8px;
+    width: 100%;
+    box-shadow:  
+            0 4px 8px rgba(120, 100, 130, 0.15),
+            0 0 8px rgba(247, 174, 248, 0.2);
+}
+.site-link {
+    color: #65044dbf;
+    text-decoration: none;
+    font-weight: bold;
+}
+.site-link:hover {
+    text-decoration: underline;
 }
 
 /* footer section */
